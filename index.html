@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dom en JavaScript</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>Exercice sur le DOM en JavaScript</h1>
+    </header>
+    <!-- 
+        1. Sélection et modification de texte
+        Crée une page avec un paragraphe : 
+        <p id="message">Bonjour !</p>
+        <button id="changer">Changer le texte</button> 
+        Au clic sur le bouton, le texte doit devenir "Bienvenue dans le DOM
+    -->
+    <section class="exercice">
+        <h2>1. Sélection et modification de texte</h2>
+        <div class="contenu">
+            <p id="message1">Bonjour !</p>
+            <button id="changer1">Changer le texte</button>
+        </div>
+    </section>
+    <hr> <br> <br>
+    <!-- 
+        2. Changer le style d’un élément
+        Crée un paragraphe avec le texte : "Je change de couleur". 
+        Ajoute un bouton : "Changer la couleur".
+        Quand on clique sur le bouton, le texte passe en rouge et la taille augmente à 24px. 
+    -->
+    <section class="exercice">
+        <h2>2. Changer le style d’un élément</h2>
+        <div class="contenu">
+            <p id="message2">Je change de couleur !</p>
+            <button id="changer2">Changer la couleur</button>
+        </div>
+    </section>
+    <hr> <br> <br>
+    <!--
+        3. Compteur avec bouton
+        Crée un compteur : <p id="compteur">0</p> <button id="incrementer">+1</button>
+        À chaque clic sur le bouton, le nombre doit augmenter de 1. 
+    -->
+   <section class="exercice">
+        <h2>3. Compteur avec bouton</h2>
+        <div class="contenu">
+            <p id="compteur">0</p>
+            <button id="incrementer">+1</button>
+        </div>
+    </section>
+    <hr> <br> <br>
+    <!-- 
+        4. Liste dynamique
+        Crée une liste vide et un bouton : 
+        <ul id="liste"></ul> 
+        <button id="ajouter">
+        Ajouter un élément</button>
+        Chaque clic sur "Ajouter un élément" insère un nouvel élément <li> avec le texte : "Élément X" (X = numéro d’ordre). 
+    -->
+    <section class="exercice">
+        <h2>4. Liste dynamique</h2>
+        <div class="contenu">
+            <ul id="liste"></ul>
+            <button id="ajouter">Ajouter un élément</button>
+        </div>
+    </section>
+    <hr> <br> <br>
+    <!-- 
+        5. Supprimer un élément
+        Crée une liste de tâches : 
+        <ul id="taches">
+             <li>Tâche 1 <button class="supprimer">Supprimer</button></li> 
+             <li>Tâche 2 <button class="supprimer">Supprimer</button></li> </ul>
+        Quand on clique sur un bouton "Supprimer", la tâche correspondante disparaît. 
+    -->
+    <section class="exercice">
+        <h2>5. Supprimer un élément</h2>
+        <div class="contenu">
+            <ul id="taches">
+                <li>Tâche 1 <button class="supprimer">Supprimer</button></li> 
+                <li>Tâche 2 <button class="supprimer">Supprimer</button></li> 
+            </ul>
+        </div>
+    </section>
+    <hr> <br> <br>
+    <!-- 
+        6. Formulaire et affichage
+        Crée un formulaire : 
+        <input type="text" id="nom" placeholder="Entrez votre nom"> 
+        <button id="valider">Valider</button> 
+        <p id="resultat"></p> 
+        Quand on clique sur "Valider", afficher : "Bonjour [nom]" dans le paragraphe #resultat. 
+    -->
+    <section class="exercice">
+        <h2>6. Formulaire et affichage</h2>
+        <div class="contenu">
+            <input type="text" id="nom" placeholder="Entrez votre nom"> 
+            <button id="valider">Valider</button> 
+            <p id="resultat"></p> 
+        </div>
+    </section>
+    <hr> <br> <br>
+    <!-- 
+        7. Mini Quiz (bonus 🏆)
+        Crée une question avec 3 options radio : 
+        <p>Quelle est la capitale du Sénégal ?</p> 
+        <label><input type="radio" name="q1" value="Dakar"> Dakar</label> 
+        <label><input type="radio" name="q1" value="Saint-Louis"> Saint-Louis</label> 
+        <label><input type="radio" name="q1" value="Touba"> Touba</label> 
+        <button id="verifier">Vérifier</button> 
+        <p id="feedback"></p> 
+        Si l’étudiante choisit Dakar, afficher "Bonne réponse !". Sinon afficher "Mauvaise réponse.".
+     -->
+    <section class="exercice">
+        <h2>7. Mini Quiz (bonus 🏆)</h2>
+        <div class="contenu">
+            <p>Quelle est la capitale du Sénégal ?</p> 
+            <label><input type="radio" name="q1" value="Dakar"> Dakar</label> 
+            <label><input type="radio" name="q1" value="Saint-Louis"> Saint-Louis</label> 
+            <label><input type="radio" name="q1" value="Touba"> Touba</label> 
+            <button id="verifier">Vérifier</button> 
+            <p id="feedback"></p> 
+        </div>
+    </section>
+    <hr> <br> <br>
+    <div class="encouragement">
+        <p>Bravo Saly! Je vois que tu fais beaucoup d'efforts et ça se ressent. Continue comme ça, le DOM n'aura plus de secrets pour toi !</p>
+        <p>Petit conseil: si un bug apparaît… pas de panique, respire, bois un verre d'eau et dis-toi: "C'est moi la boss du JavaScript, pas lui!"</p>
+        <p>Courage, tu es sur la bonne voie.</p>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
